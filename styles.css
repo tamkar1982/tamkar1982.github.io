@@ -840,6 +840,13 @@ html[data-theme="light"] .btn-primary {
   color: var(--text-muted);
 }
 
+.role-current-chip {
+  margin-left: 8px;
+  vertical-align: middle;
+  font-size: 0.68rem;
+  padding: 2px 8px;
+}
+
 .edu-row {
   display: flex;
   justify-content: space-between;
