@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamer Karakaya — Data Scientist &amp; AI Solutions Architect</title>
+  <meta
+    name="description"
+    content="Portfolio von Tamer Karakaya — Data Scientist & AI Solutions Architect in Berlin. Local AI Inference, Vision-First RAG mit Qdrant, Python Automation & Cybersecurity."
+  />
+  <meta property="og:title" content="Tamer Karakaya — Data Scientist & AI Solutions Architect" />
+  <meta
+    property="og:description"
+    content="Datensouveräne, lokale KI-Systeme, Vision-First RAG mit 3-Ebenen-Qdrant, Python-Automatisierung und Cybersecurity."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/vision_rag_architektur.jpg" />
+
+  <!-- Crisp SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050914'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338BDF8' stroke-width='2.5'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23F8FAFC'%3ETK%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Metrics/Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme immediately to prevent light/dark flash
+    (function () {
+      const savedTheme = localStorage.getItem("tk_theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Subtle ambient engineering grid & glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Tamer Karakaya Home">
+        <span class="brand-mark">TK</span>
+        <span class="brand-text">Tamer Karakaya</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Hauptnavigation">
+        <a href="#about" data-i18n="nav.about">Über mich</a>
+        <a href="#project" data-i18n="nav.project">Flaggschiff-Projekt</a>
+        <a href="#experience" data-i18n="nav.experience">Werdegang</a>
+        <a href="#skills" data-i18n="nav.skills">Kompetenzen</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group" aria-label="Sprache wählen">
+          <button type="button" class="lang-btn active" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Designmodus wechseln"
+          title="Dark / Light Mode"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Menü öffnen"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Berlin, Deutschland · Offen für neue Herausforderungen</span>
+          </div>
+
+          <h1 class="hero-title">Tamer Karakaya</h1>
+          <p class="hero-role" data-i18n="hero.role">
+            Data Scientist &amp; AI Solutions Architect
+          </p>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Ich entwickle datensouveräne, lokale KI-Systeme und belastbare Datenarchitekturen –
+            an der Schnittstelle aus klassischem Engineering, Python-Automatisierung und Cybersecurity.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#project" class="btn btn-primary" data-i18n="hero.cta_project">
+              Flaggschiff-Projekt ansehen
+            </a>
+            <a
+              href="https://github.com/tamkar1982"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/tamer-karakaya-91867b13b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Proof Snapshot Card -->
+        <aside class="hero-card glass-card" aria-label="Kurzprofil">
+          <div class="hero-card-header">
+            <span class="mono-label" data-i18n="hero.card_label">PROFIL-ÜBERBLICK</span>
+            <span class="chip chip-emerald" data-i18n="hero.card_badge">Verifiziertes Profil</span>
+          </div>
+
+          <div class="snapshot-grid">
+            <div class="snapshot-item">
+              <div class="snapshot-value">~10 <span data-i18n="hero.stat1_unit">Jahre</span></div>
+              <div class="snapshot-desc" data-i18n="hero.stat1_desc">
+                Engineering, Software-Architektur &amp; Datenmanagement bei IAV
+              </div>
+            </div>
+            <div class="snapshot-item">
+              <div class="snapshot-value">M.Sc. <span class="accent-sub">(1,5)</span></div>
+              <div class="snapshot-desc" data-i18n="hero.stat2_desc">
+                Maschinenbau TU Berlin &amp; Kraftfahrzeugmeister
+              </div>
+            </div>
+            <div class="snapshot-item">
+              <div class="snapshot-value">100 %</div>
+              <div class="snapshot-desc" data-i18n="hero.stat3_desc">
+                Fakten-Recall im lokalen Vision-First RAG Benchmark (vs. 48,9 % Text-RAG)
+              </div>
+            </div>
+            <div class="snapshot-item">
+              <div class="snapshot-value">Security</div>
+              <div class="snapshot-desc" data-i18n="hero.stat4_desc">
+                Google Cybersecurity Certificate · On-Premise &amp; DSGVO-Fokus
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <span class="mono-small">Berlin · Vor Ort · Hybrid · Remote</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT / VALUE PILLARS ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="about.kicker">PROFIL &amp; ANSATZ</span>
+          <h2 class="section-title" data-i18n="about.title">
+            Ingenieurs-Disziplin trifft auf datensouveräne KI
+          </h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Daten sind nur so wertvoll wie die Sicherheit und Architektur, mit der sie verarbeitet werden.
+            Mein Weg vom Kfz-Meister und M.Sc. Maschinenbau über die Fahrzeugprüfung bis zu Software-Architektur,
+            Datenmanagement und KI-Systemen prägt meine Arbeitsweise: reproduzierbar, prüfbar und ohne unnötige Blackbox.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card glass-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                <rect x="9" y="9" width="6" height="6" rx="1"></rect>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="about.p1_title">Local AI &amp; On-Premise Inference</h3>
+            <p data-i18n="about.p1_desc">
+              Konzeption und Optimierung lokaler LLM- und Multimodal-Pipelines (z. B. Qwen, OMLX, Qdrant,
+              Docling, n8n, ComfyUI) auf dedizierter GPU- und Unified-Memory-Hardware – für echte Datensouveränität ohne Cloud-Zwang.
+            </p>
+          </article>
+
+          <article class="pillar-card glass-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 3v18h18"></path>
+                <path d="m7 14 4-4 3 3 5-6"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="about.p2_title">Data Science &amp; Python Automation</h3>
+            <p data-i18n="about.p2_desc">
+              End-to-End-Datenanalyse, strukturierte Extraktion und die gezielte Verbindung deterministischer
+              Prüfketten (Python, SQL, Pydantic) mit generativer KI, damit Ergebnisse messbar und verlässlich bleiben.
+            </p>
+          </article>
+
+          <article class="pillar-card glass-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="about.p3_title">AI Security &amp; Governance</h3>
+            <p data-i18n="about.p3_desc">
+              Absicherung von KI-Workflows durch Least-Privilege-Rechte, Prompt-Injection-Prävention,
+              nachvollziehbare Audit-Trails und DSGVO-konforme Architektur – untermauert durch das Google Cybersecurity Certificate.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FLAGSHIP PROJECT CASE STUDY ===== -->
+    <section class="section section-alt" id="project">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="project.kicker">OPEN-SOURCE FLAGGSCHIFF-PROJEKT</span>
+          <h2 class="section-title" data-i18n="project.title">
+            Vision-First Local RAG — 3-Ebenen-Qdrant + Qwen4-35B
+          </h2>
+          <p class="section-subtitle" data-i18n="project.subtitle">
+            Klassisches Text-RAG verliert in technischen Dokumenten Diagramme, Farbcodierungen, Stempel und
+            kleingedruckte Fußnoten. Dieses lokal auf einem Mac Studio (96 GB Unified Memory) entwickelte System
+            versteht PDF-Seiten direkt als Bilder und skaliert über eine 3-Ebenen-Qdrant-Architektur mühelos auf hunderte Seiten.
+          </p>
+        </div>
+
+        <div class="project-showcase glass-card reveal">
+          <!-- Visual Architecture Preview (Click to open full-screen lightbox) -->
+          <div class="project-visual-col">
+            <button
+              type="button"
+              class="visual-frame"
+              id="open-lightbox"
+              aria-label="Architektur-Grafik vergrößern"
+            >
+              <img
+                src="assets/vision_rag_architektur.jpg"
+                alt="Architektur und Benchmark: Lokales Vision-First RAG mit 3-Ebenen-Qdrant und Qwen4-35B"
+                loading="lazy"
+              />
+              <span class="visual-zoom-badge" data-i18n="project.zoom_hint">
+                Klicken zum Vergrößern
+              </span>
+            </button>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/tamkar1982/vision-first-local-rag"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span data-i18n="project.cta_repo">Quellcode auf GitHub ansehen</span>
+              </a>
+              <span class="tech-tag-inline">Python 3.12 · Qdrant · OMLX · PyMuPDF · Pydantic · Streamlit</span>
+            </div>
+          </div>
+
+          <!-- Measured Benchmarks & Interactive Architecture Explorer -->
+          <div class="project-details-col">
+            <!-- Real Benchmark Comparison -->
+            <div class="benchmark-box">
+              <div class="benchmark-header">
+                <span class="mono-label" data-i18n="project.bench_label">GEMESSENER PRAXIS-BENCHMARK</span>
+                <span class="mono-small" data-i18n="project.bench_hw">Mac Studio M5 Ultra 96 GB · 0 Cloud</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-label-row">
+                  <span data-i18n="project.bar_text">Klassisches Text-Chunk RAG (Baseline)</span>
+                  <span class="mono-val amber">48,9 %</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bar-amber" data-width="48.9%"></div>
+                </div>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-label-row">
+                  <span data-i18n="project.bar_vision">3-Ebenen Qdrant Vision-First RAG (max. 4 Bilder)</span>
+                  <span class="mono-val emerald">100,0 %</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bar-emerald" data-width="100%"></div>
+                </div>
+              </div>
+
+              <div class="metrics-mini-grid">
+                <div class="mini-metric">
+                  <span class="mini-num">356 S.</span>
+                  <span class="mini-lbl" data-i18n="project.m1">NASA SE Handbook live indiziert (0 Fehler)</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="mini-num">~22k</span>
+                  <span class="mini-lbl" data-i18n="project.m2">Prompt-Tokens/Frage (&lt;10 % Kontextbudget)</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="mini-num">99,9 %</span>
+                  <span class="mini-lbl" data-i18n="project.m3">OMLX KV-Cache-Hit auf Folgefragen</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="mini-num">~210</span>
+                  <span class="mini-lbl" data-i18n="project.m4">Tokens/s Live-Streaming lokal</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 3-Layer Architecture Tabs -->
+            <div class="arch-tabs-wrap">
+              <div class="arch-tabs" role="tablist" aria-label="Architektur-Stufen">
+                <button type="button" class="arch-tab active" role="tab" aria-selected="true" data-tab="ingest" data-i18n="project.tab1">
+                  1. Smart Ingestion
+                </button>
+                <button type="button" class="arch-tab" role="tab" aria-selected="false" data-tab="qdrant" data-i18n="project.tab2">
+                  2. 3-Ebenen Qdrant
+                </button>
+                <button type="button" class="arch-tab" role="tab" aria-selected="false" data-tab="verify" data-i18n="project.tab3">
+                  3. KV-Cache &amp; Check
+                </button>
+              </div>
+
+              <div class="arch-panel active" role="tabpanel" data-panel="ingest">
+                <p data-i18n="project.tab1_body">
+                  Dual-Resolution-Rendering (1280 / 2048 px) kombiniert mit konservativem Smart Page Routing via PyMuPDF:
+                  Reine Fließtext-Seiten (47,8 % im NASA-Test) werden verlustfrei lokal indiziert, während jede Seite mit
+                  Diagrammen, Tabellen, Callout-Boxen oder Fußnoten (&lt;7,8pt) direkt ans VLM geht. Alle Seitenbilder bleiben
+                  für Q&amp;A erhalten; der PDF-vs.-Druckseiten-Offset (z. B. +13) wird automatisch erkannt.
+                </p>
+              </div>
+              <div class="arch-panel" role="tabpanel" data-panel="qdrant">
+                <p data-i18n="project.tab2_body">
+                  Statt das Kontextfenster künstlich auf 1M Tokens hochzuschrauben, speichert Qdrant drei Ebenen lokal:
+                  Dokument-Überblick (Ebene 3), verlustfreie 10-Seiten-Blöcke (Ebene 2) und Einzelseiten plus SQLite FTS5 BM25
+                  (Ebene 1, fusioniert via RRF). Nachbarseiten (p±1) und Querverweise werden automatisch nachgezogen.
+                </p>
+              </div>
+              <div class="arch-panel" role="tabpanel" data-panel="verify">
+                <p data-i18n="project.tab3_body">
+                  Eine Append-Only Chat-Session hält geladene Blöcke und Bilder byte-identisch im OMLX Paged SSD KV-Cache und
+                  hängt bei Themenwechseln nur neue Seiten hinten an (bis 99,9 % Cache-Treffer, Live-Streaming). Danach prüft
+                  ein deterministischer Python-Verifier jede zitierte Seitenzahl und Kennzahl gegen die geladenen Quellen.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="portfolio-roadmap-note reveal" data-i18n="project.more_note">
+          Weitere Open-Source-Projekte rund um Local AI, Automatisierung und AI Security werden fortlaufend auf
+          <a href="https://github.com/tamkar1982" target="_blank" rel="noopener noreferrer">GitHub</a> ergänzt.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE & EDUCATION ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="exp.kicker">WERDEGANG &amp; QUALIFIKATIONEN</span>
+          <h2 class="section-title" data-i18n="exp.title">
+            Über 10 Jahre Engineering-Praxis &amp; fundierte Ausbildung
+          </h2>
+        </div>
+
+        <div class="timeline-two-col">
+          <!-- Column 1: Professional Experience -->
+          <div class="reveal">
+            <h3 class="col-heading" data-i18n="exp.work_heading">Berufserfahrung</h3>
+            <div class="timeline">
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org">IAV GmbH</span>
+                  <span class="mono-small" data-i18n="exp.iav_span">Apr. 2017 – Heute · Berlin</span>
+                </div>
+                <div class="role-progression">
+                  <div class="role-step">
+                    <div class="role-title-row">
+                      <strong data-i18n="exp.iav_r1">Datenmanagement</strong>
+                      <span class="mono-tiny" data-i18n="exp.iav_r1_date">März 2023 – Heute</span>
+                    </div>
+                  </div>
+                  <div class="role-step">
+                    <div class="role-title-row">
+                      <strong data-i18n="exp.iav_r2">Software-Architekt</strong>
+                      <span class="mono-tiny" data-i18n="exp.iav_r2_date">März 2022 – März 2023</span>
+                    </div>
+                    <p class="role-note" data-i18n="exp.iav_r2_note">
+                      Python, Data Science, Datenanalyse, Hardware-nahe Systemarchitektur
+                    </p>
+                  </div>
+                  <div class="role-step">
+                    <div class="role-title-row">
+                      <strong data-i18n="exp.iav_r3">Versuchs- und Entwicklungsingenieur</strong>
+                      <span class="mono-tiny" data-i18n="exp.iav_r3_date">Apr. 2017 – März 2022</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org">DEKRA</span>
+                  <span class="mono-small" data-i18n="exp.dekra_date">Juli 2015 – März 2017</span>
+                </div>
+                <strong data-i18n="exp.dekra_role">Amtlich anerkannter Prüfer / Prüfingenieur</strong>
+              </article>
+
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org">GTÜ</span>
+                  <span class="mono-small" data-i18n="exp.gtue_date">Aug. 2014 – Juni 2015 · Berlin</span>
+                </div>
+                <strong data-i18n="exp.gtue_role">Prüfingenieur</strong>
+              </article>
+            </div>
+          </div>
+
+          <!-- Column 2: Education & Certifications -->
+          <div class="reveal">
+            <h3 class="col-heading" data-i18n="exp.edu_heading">Ausbildung</h3>
+            <div class="timeline">
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org">Technische Universität Berlin</span>
+                  <span class="mono-small">2012 – 2015</span>
+                </div>
+                <div class="edu-row">
+                  <strong>Master of Science (M.Sc.), Mechanical Engineering</strong>
+                  <span class="grade-badge" data-i18n="exp.msc_grade">Note 1,5</span>
+                </div>
+              </article>
+
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org">Technische Universität Berlin</span>
+                  <span class="mono-small">2009 – 2012</span>
+                </div>
+                <div class="edu-row">
+                  <strong>Bachelor of Science (B.Sc.), Mechanical Engineering</strong>
+                  <span class="grade-badge" data-i18n="exp.bsc_grade">Note 2,1</span>
+                </div>
+              </article>
+
+              <article class="timeline-item glass-card">
+                <div class="timeline-meta">
+                  <span class="timeline-org" data-i18n="exp.meister_org">Innung des Kraftfahrzeuggewerbes Berlin</span>
+                  <span class="mono-small">2005 – 2007</span>
+                </div>
+                <strong data-i18n="exp.meister_title">Kraftfahrzeugmeister, Fahrzeugtechnik</strong>
+              </article>
+            </div>
+
+            <h3 class="col-heading certs-heading" data-i18n="exp.cert_heading">Zertifikate</h3>
+            <div class="certs-grid">
+              <div class="cert-card glass-card">
+                <span class="cert-year">2025</span>
+                <div>
+                  <strong>Google Cybersecurity Certificate</strong>
+                  <span class="cert-issuer">Google / Coursera</span>
+                </div>
+              </div>
+              <div class="cert-card glass-card">
+                <span class="cert-year">2023</span>
+                <div>
+                  <strong>Introduction to Git and GitHub</strong>
+                  <span class="cert-issuer">Coursera</span>
+                </div>
+              </div>
+              <div class="cert-card glass-card">
+                <span class="cert-year">2022</span>
+                <div>
+                  <strong>Data Scientist with Python</strong>
+                  <span class="cert-issuer">StackFuel</span>
+                </div>
+              </div>
+              <div class="cert-card glass-card">
+                <span class="cert-year">2019</span>
+                <div>
+                  <strong>Data Analyst with Python</strong>
+                  <span class="cert-issuer">StackFuel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS MATRIX ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="skills.kicker">TECH STACK &amp; KOMPETENZEN</span>
+          <h2 class="section-title" data-i18n="skills.title">Werkzeuge &amp; Schwerpunkte</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group glass-card reveal">
+            <h3 data-i18n="skills.g1">Local AI &amp; Retrieval</h3>
+            <div class="tag-list">
+              <span class="tag">Large Language Models (LLM)</span>
+              <span class="tag">Vision-Language Models (VLM)</span>
+              <span class="tag">Retrieval-Augmented Generation (RAG)</span>
+              <span class="tag">Qdrant Vector DB</span>
+              <span class="tag">OMLX / Apple MLX</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Docling</span>
+              <span class="tag">n8n</span>
+              <span class="tag">ComfyUI</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card reveal">
+            <h3 data-i18n="skills.g2">Data Science &amp; Engineering</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Data Science</span>
+              <span class="tag">Datenanalyse</span>
+              <span class="tag">SQL / SQLite FTS5</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">PyMuPDF</span>
+              <span class="tag">JSON / API Pipelines</span>
+              <span class="tag">Streamlit</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card reveal">
+            <h3 data-i18n="skills.g3">Security &amp; System-Architektur</h3>
+            <div class="tag-list">
+              <span class="tag">AI Security</span>
+              <span class="tag">Cybersecurity (Google Cert.)</span>
+              <span class="tag">Prompt-Injection-Prävention</span>
+              <span class="tag">Datensouveränität &amp; DSGVO</span>
+              <span class="tag">Least-Privilege-Design</span>
+              <span class="tag">Software-Architektur</span>
+              <span class="tag">Datenmanagement</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT CTA ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card glass-card reveal">
+          <span class="section-kicker" data-i18n="contact.kicker">KONTAKT</span>
+          <h2 class="contact-title" data-i18n="contact.title">
+            Interesse an einem fachlichen Austausch oder einer Zusammenarbeit?
+          </h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            Ob für eine Rolle im Bereich Data Science, AI Solutions Architecture oder lokale, datensouveräne KI-Systeme
+            in Berlin (Vor Ort, Hybrid oder Remote) – ich freue mich über eine direkte Nachricht auf LinkedIn oder
+            einen Blick in meine Repositories auf GitHub.
+          </p>
+          <div class="contact-actions">
+            <a
+              href="https://www.linkedin.com/in/tamer-karakaya-91867b13b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-i18n="contact.cta_linkedin"
+            >
+              Auf LinkedIn vernetzen
+            </a>
+            <a
+              href="https://github.com/tamkar1982"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              data-i18n="contact.cta_github"
+            >
+              GitHub-Profil ansehen
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Tamer Karakaya · Berlin</span>
+      <span class="footer-note" data-i18n="footer.note">
+        Ohne Tracker &amp; ohne Cookies · Gehostet auf GitHub Pages
+      </span>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal for Architecture Graphic -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Architektur-Grafik Vollbild">
+    <button type="button" class="lightbox-close" id="close-lightbox" aria-label="Schließen">&times;</button>
+    <img
+      src="assets/vision_rag_architektur.jpg"
+      alt="Vollbildansicht: Lokales Vision-First RAG Architektur-Grafik"
+    />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
