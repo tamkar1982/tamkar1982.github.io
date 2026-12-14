@@ -157,24 +157,24 @@
         <aside class="hero-card glass-card" aria-label="Kurzprofil">
           <div class="hero-card-header">
             <span class="mono-label" data-i18n="hero.card_label">PROFIL-ÜBERBLICK</span>
-            <span class="chip chip-emerald" data-i18n="hero.card_badge">Verifiziertes Profil</span>
+            <span class="chip chip-emerald" data-i18n="hero.card_badge">Systems &amp; AI</span>
           </div>
 
           <div class="snapshot-grid">
             <div class="snapshot-item">
               <div class="snapshot-value">~10 <span data-i18n="hero.stat1_unit">Jahre</span></div>
               <div class="snapshot-desc" data-i18n="hero.stat1_desc">
-                Engineering, Software-Architektur &amp; Datenmanagement bei IAV
+                Systemarchitektur, Datenmanagement &amp; Engineering bei IAV
               </div>
             </div>
             <div class="snapshot-item">
-              <div class="snapshot-value">M.Sc. <span class="accent-sub">(1,5)</span></div>
+              <div class="snapshot-value">M.Sc.</div>
               <div class="snapshot-desc" data-i18n="hero.stat2_desc">
-                Maschinenbau TU Berlin &amp; Kraftfahrzeugmeister
+                Maschinenbau (TU Berlin) &amp; Kraftfahrzeugmeister
               </div>
             </div>
             <div class="snapshot-item">
-              <div class="snapshot-value">100 %</div>
+              <div class="snapshot-value" data-i18n="hero.stat3_val">100 %</div>
               <div class="snapshot-desc" data-i18n="hero.stat3_desc">
                 Fakten-Recall im lokalen Vision-First RAG Benchmark (vs. 48,9 % Text-RAG)
               </div>
@@ -188,7 +188,7 @@
           </div>
 
           <div class="hero-card-footer">
-            <span class="mono-small">Berlin · Vor Ort · Hybrid · Remote</span>
+            <span class="mono-small" data-i18n="hero.card_footer">Berlin · Hybrid · Remote</span>
           </div>
         </aside>
       </div>
@@ -318,7 +318,7 @@
               <div class="bar-group">
                 <div class="bar-label-row">
                   <span data-i18n="project.bar_text">Klassisches Text-Chunk RAG (Baseline)</span>
-                  <span class="mono-val amber">48,9 %</span>
+                  <span class="mono-val amber" data-i18n="project.bar_text_val">48,9 %</span>
                 </div>
                 <div class="bar-track">
                   <div class="bar-fill bar-amber" data-width="48.9%"></div>
@@ -328,7 +328,7 @@
               <div class="bar-group">
                 <div class="bar-label-row">
                   <span data-i18n="project.bar_vision">3-Ebenen Qdrant Vision-First RAG (max. 4 Bilder)</span>
-                  <span class="mono-val emerald">100,0 %</span>
+                  <span class="mono-val emerald" data-i18n="project.bar_vision_val">100,0 %</span>
                 </div>
                 <div class="bar-track">
                   <div class="bar-fill bar-emerald" data-width="100%"></div>
@@ -337,7 +337,7 @@
 
               <div class="metrics-mini-grid">
                 <div class="mini-metric">
-                  <span class="mini-num">356 S.</span>
+                  <span class="mini-num" data-i18n="project.m1_num">356 S.</span>
                   <span class="mini-lbl" data-i18n="project.m1">NASA SE Handbook live indiziert (0 Fehler)</span>
                 </div>
                 <div class="mini-metric">
@@ -345,7 +345,7 @@
                   <span class="mini-lbl" data-i18n="project.m2">Prompt-Tokens/Frage (&lt;10 % Kontextbudget)</span>
                 </div>
                 <div class="mini-metric">
-                  <span class="mini-num">99,9 %</span>
+                  <span class="mini-num" data-i18n="project.m3_num">99,9 %</span>
                   <span class="mini-lbl" data-i18n="project.m3">OMLX KV-Cache-Hit auf Folgefragen</span>
                 </div>
                 <div class="mini-metric">
@@ -426,32 +426,32 @@
                   <div class="role-step">
                     <div class="role-title-row">
                       <strong>
-                        <span data-i18n="exp.iav_r0">Software-Architektur-Modellierung</span>
+                        <span data-i18n="exp.iav_r0">Systemarchitekt &amp; Berater für Automatisierung</span>
                         <span class="chip chip-emerald role-current-chip" data-i18n="exp.current_badge">Aktuell</span>
                       </strong>
-                      <span class="mono-tiny" data-i18n="exp.iav_r0_date">Jan. 2026 – Heute</span>
+                      <span class="mono-tiny" data-i18n="exp.iav_r0_date">Jan. 2025 – Heute</span>
                     </div>
-                  </div>
-                  <div class="role-step">
-                    <div class="role-title-row">
-                      <strong data-i18n="exp.iav_r1">Datenmanagement</strong>
-                      <span class="mono-tiny" data-i18n="exp.iav_r1_date">März 2023 – Dez. 2025</span>
-                    </div>
-                  </div>
-                  <div class="role-step">
-                    <div class="role-title-row">
-                      <strong data-i18n="exp.iav_r2">Software-Architekt</strong>
-                      <span class="mono-tiny" data-i18n="exp.iav_r2_date">März 2022 – März 2023</span>
-                    </div>
-                    <p class="role-note" data-i18n="exp.iav_r2_note">
-                      Python, Data Science, Datenanalyse, Hardware-nahe Systemarchitektur
+                    <p class="role-note" data-i18n="exp.iav_r0_note">
+                      Systemarchitektur-Modellierung, Requirements Traceability, Python-Automatisierung &amp; KI-Workflows
                     </p>
                   </div>
                   <div class="role-step">
                     <div class="role-title-row">
-                      <strong data-i18n="exp.iav_r3">Versuchs- und Entwicklungsingenieur</strong>
-                      <span class="mono-tiny" data-i18n="exp.iav_r3_date">Apr. 2017 – März 2022</span>
+                      <strong data-i18n="exp.iav_r1">Systems Engineer – Datenmanagement &amp; Validierung</strong>
+                      <span class="mono-tiny" data-i18n="exp.iav_r1_date">Okt. 2021 – Jan. 2025</span>
                     </div>
+                    <p class="role-note" data-i18n="exp.iav_r1_note">
+                      Technisches Datenmanagement, Systemvalidierung &amp; Python-Datenanalyse
+                    </p>
+                  </div>
+                  <div class="role-step">
+                    <div class="role-title-row">
+                      <strong data-i18n="exp.iav_r2">Versuchs- und Entwicklungsingenieur</strong>
+                      <span class="mono-tiny" data-i18n="exp.iav_r2_date">Apr. 2017 – Okt. 2021</span>
+                    </div>
+                    <p class="role-note" data-i18n="exp.iav_r2_note">
+                      Regulatorische Prüfprozesse, Messdatenanalyse (Python) &amp; Qualitätssicherung
+                    </p>
                   </div>
                 </div>
               </article>
@@ -459,7 +459,7 @@
               <article class="timeline-item glass-card">
                 <div class="timeline-meta">
                   <span class="timeline-org">DEKRA</span>
-                  <span class="mono-small" data-i18n="exp.dekra_date">Juli 2015 – März 2017</span>
+                  <span class="mono-small" data-i18n="exp.dekra_date">Juli 2015 – März 2017 · Berlin</span>
                 </div>
                 <strong data-i18n="exp.dekra_role">Amtlich anerkannter Prüfer / Prüfingenieur</strong>
               </article>
@@ -469,7 +469,7 @@
                   <span class="timeline-org">GTÜ</span>
                   <span class="mono-small" data-i18n="exp.gtue_date">Aug. 2014 – Juni 2015 · Berlin</span>
                 </div>
-                <strong data-i18n="exp.gtue_role">Prüfingenieur</strong>
+                <strong data-i18n="exp.gtue_role">Prüfingenieur (Qualifizierung)</strong>
               </article>
             </div>
           </div>
@@ -485,7 +485,6 @@
                 </div>
                 <div class="edu-row">
                   <strong>Master of Science (M.Sc.), Mechanical Engineering</strong>
-                  <span class="grade-badge" data-i18n="exp.msc_grade">Note 1,5</span>
                 </div>
               </article>
 
@@ -496,7 +495,6 @@
                 </div>
                 <div class="edu-row">
                   <strong>Bachelor of Science (B.Sc.), Mechanical Engineering</strong>
-                  <span class="grade-badge" data-i18n="exp.bsc_grade">Note 2,1</span>
                 </div>
               </article>
 
@@ -575,7 +573,7 @@
               <span class="tag">Python</span>
               <span class="tag">Machine Learning</span>
               <span class="tag">Data Science</span>
-              <span class="tag">Datenanalyse</span>
+              <span class="tag" data-i18n="skills.t_analytics">Datenanalyse</span>
               <span class="tag">SQL / SQLite FTS5</span>
               <span class="tag">Pydantic</span>
               <span class="tag">PyMuPDF</span>
@@ -589,11 +587,11 @@
             <div class="tag-list">
               <span class="tag">AI Security</span>
               <span class="tag">Cybersecurity (Google Cert.)</span>
-              <span class="tag">Prompt-Injection-Prävention</span>
-              <span class="tag">Datensouveränität &amp; DSGVO</span>
+              <span class="tag" data-i18n="skills.t_prompt_inj">Prompt-Injection-Prävention</span>
+              <span class="tag" data-i18n="skills.t_gdpr">Datensouveränität &amp; DSGVO</span>
               <span class="tag">Least-Privilege-Design</span>
-              <span class="tag">Software-Architektur</span>
-              <span class="tag">Datenmanagement</span>
+              <span class="tag" data-i18n="skills.t_sysarch">Systemarchitektur</span>
+              <span class="tag" data-i18n="skills.t_dataman">Datenmanagement</span>
               <span class="tag">Git &amp; GitHub</span>
             </div>
           </div>
@@ -611,7 +609,7 @@
           </h2>
           <p class="contact-desc" data-i18n="contact.desc">
             Ob für eine Rolle im Bereich Data Science, AI Solutions Architecture oder lokale, datensouveräne KI-Systeme
-            in Berlin (Vor Ort, Hybrid oder Remote) – ich freue mich über eine direkte Nachricht auf LinkedIn oder
+            in Berlin (Hybrid oder Remote) – ich freue mich über eine direkte Nachricht auf LinkedIn oder
             einen Blick in meine Repositories auf GitHub.
           </p>
           <div class="contact-actions">

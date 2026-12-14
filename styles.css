@@ -600,10 +600,10 @@ html[data-theme="light"] .btn-primary {
 .visual-zoom-badge {
   position: absolute;
   right: 12px;
-  bottom: 12px;
+  top: 12px;
   padding: 6px 11px;
   border-radius: 999px;
-  background: rgba(5, 9, 20, 0.85);
+  background: rgba(5, 9, 20, 0.88);
   border: 1px solid rgba(56, 189, 248, 0.45);
   color: #f8fafc;
   font-family: var(--font-mono);
@@ -649,6 +649,8 @@ html[data-theme="light"] .btn-primary {
 .bar-label-row {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
   font-size: 0.86rem;
   margin-bottom: 6px;
 }
@@ -656,6 +658,8 @@ html[data-theme="light"] .btn-primary {
 .mono-val {
   font-family: var(--font-mono);
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .mono-val.amber {
@@ -983,8 +987,8 @@ html[data-theme="light"] .btn-primary {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(3, 7, 18, 0.92);
-  backdrop-filter: blur(8px);
+  background: rgba(3, 7, 18, 0.96);
+  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: center;
